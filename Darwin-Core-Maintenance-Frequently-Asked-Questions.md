@@ -1,5 +1,3 @@
-### Darwin Core Maintenance FAQ
-
 This page is meant to answer questions about the maintenance of the [Darwin Core (DwC) standard](https://www.tdwg.org/standards/dwc/). If you would like to add a question specifically about the maintenance of Darwin Core, [please open an issue](https://github.com/tdwg/dwc/issues/new) explaining what you would like to see covered on this page. If you can not or do not want to use Github, please instead send a message to the mailing list tdwg-content@lists.tdwg.org.
 
 **Who manages the Darwin Core standard?**
